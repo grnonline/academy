@@ -1,1 +1,15 @@
-GRN
+= GRN Academy Support
+
+== Guidance for Learners
+
+=== Where do I go to see the available courses?
+
+=== How do I sign up for a course?
+
+=== How do I attend a course I signed up for?
+
+=== Do I receive a certificate for completing a course?
+
+== Guidance for Instructors
+
+=== How do I set up my new course?
